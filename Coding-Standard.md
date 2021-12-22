@@ -62,4 +62,10 @@ end.<br>
 • Keep your Application.java (your entry Class) in the top-level source directory.<br>
 ### 8. Provide global exception handling: 
 We need a consistent way of dealing with exceptions.<br>
+### 9. Keep it simple and Stupid:
+• Don’t write complex code.<br>
+• Don’t write code when you are tired or in a bad mood.<br>
+• Optimization vs Readability, always write code that simple to read and which will be understandable for developers. Because time and resources that will be spent on hard readable code will be much higher than what you get from optimization.<br>
+• Commit messages should describe both what the commit changes and how it does it.<br>
+• ARCHITECTURE FIRST, writing code without thinking of its architecture is useless in the same way as dreaming about your desires without a plan of achieving them.
 
