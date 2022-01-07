@@ -7,10 +7,9 @@ As a developer, our main aim is to write the best code we possibly can. We want 
 
 There are different documentation tools for defferent programming languages such as,
 1.   Doxygen (C, C++, C♯, D, Fortran, IDL, Java, Objective-C, Perl, PHP, Python, Tcl, and VHDL).
-2.   GhostDoc (C#, Visual Basic, C++/CLI, JavaScript).
-3.   **Javadoc  (Java)**
-4.   Docurium (Ruby).
-We are working with **Java**. So we are going to choose between **Doxygen** and **Javadoc.**
+2.   **Javadoc  (Java)**
+3.   Docurium (Ruby).
+We are working with **PHP & Laravel Framework**. So we are going to choose between **Doxygen** and **Javadoc.**
 
 **Comparison between Doxygen and Javadoc :**
 
