@@ -8,7 +8,6 @@
 ➢ Small Methods<br>
 ➢ Duplication<br>
 ➢ Variables/Methods Declaration<br>
-➢ Structure your code correctly<br>
 ➢ Provide global exception handling<br>
 ➢ Keep this simple and Stupid<br>
 
@@ -52,20 +51,23 @@ Avoid code duplication. If we cannot reuse a method in other place then probably
 • Encapsulate the code you feel might changed in future.<br>
 • Make variable and methods private by default and increasing access step by step like from a private to protected and not public.<br>
 • Classes, methods or functions should be Open for extension and Closed for modification(Open Closed Design Principle).<br>
-### 7. Structure your code correctly:
-• Default packages not allowed. It can cause particular problems for Spring Boot applications that use the** @ComponentScan**, **@EntityScan** or **@SpringBootApplication** annotations since every class from every jar is read.<br>
-• All variables in the class should be declared at the top of the class.<br>
-• If variable is used only in one method then it would be better to declare it as a local variable of this method.<br>
-• Methods should be declared in the same order as they are used (from top to bottom).<br>
-• More important methods should be declared at the top of a class and minor methods at the
-end.<br>
-• Keep your Application.java (your entry Class) in the top-level source directory.<br>
-### 8. Provide global exception handling: 
+
+### 7. Provide global exception handling: 
 We need a consistent way of dealing with exceptions.<br>
-### 9. Keep it simple and Stupid:
+### 8. Keep it simple and Stupid:
 • Don’t write complex code.<br>
 • Don’t write code when you are tired or in a bad mood.<br>
 • Optimization vs Readability, always write code that simple to read and which will be understandable for developers. Because time and resources that will be spent on hard readable code will be much higher than what you get from optimization.<br>
 • Commit messages should describe both what the commit changes and how it does it.<br>
-• ARCHITECTURE FIRST, writing code without thinking of its architecture is useless in the same way as dreaming about your desires without a plan of achieving them.
+• ARCHITECTURE FIRST, writing code without thinking of its architecture is useless in the same way as dreaming about your desires without a plan of achieving them.<br>
+### 9. For Database Handling: 
+•Database name will be start with Capital letter & will be as like as our project.<br>
+•All the table name will be lowercase & in plural form.<br>
+
+
+### 10. For Laravel Handling: 
+•Model name will be same as like as table name(but in singular & starts with Uppercase).<br>
+•There should be controller for every model.<br>
+•Routes should be meaningful.<br>
+
 
