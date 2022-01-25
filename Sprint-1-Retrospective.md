@@ -41,10 +41,10 @@
 
 ### Checklists of our Sprint-1:
 
-> 	Log in Authentication
-> 	Sign Up Authentication
-> 	Contact Form
-> 	View part design
+*  	Log in Authentication
+*  	Sign Up Authentication
+*  	Contact Form
+*  	View part design
 
 
 
