@@ -23,11 +23,28 @@ There are five types of features will use in sprint 2.<br>
 5. Searching 
 
 ### Update About The Features:
-| __Features__           | __Appointed Team Members__ | __Deadlines__  | __Progress__   |
-|------------------------|----------------------------|----------------|----------------
-| Action-1               | EI                         | 02/03/2021     |30%             |
-| Action-2(1.1,1.2,1.3)  | EI                         | 02/03/2021     |
-| Action-2(1.4,1.5,2.1)  | SN                         | 02/03/2021     |
-| Action-2(2.2,2.3,2.4)  | SR                         | 02/03/2021     |
-|Action-5(2.5,3.1,3.2)   | AU,SH                      | 02/03/2021     |
+| __Features__                     | __Appointed Team Members__ | __Deadlines__        | __Progress__   |
+|----------------------------------|----------------------------|----------------------|----------------
+| Payment Form                     | EI                         | 15 January, 2022     |      30%       |
+| Forgot password Authentication   | AU                         | 15 January, 2022     |      25%       |
+| Make Request for Teacher         | SR                         | 15 January, 2022     |      20%       |
+| Make Profile                     | SAN                        | 15 January, 2022     |      20%       |
+| Searching                        | SH                         | 15 January, 2022     |      00%       |
+
+
+### Problem Occurs:
+
+Our team member Ikramul Islam Emon faced some issues when he tried to push folder in to our git repository. For this he find a solution. The steps he describes to us:<br****>
+
+1. git init
+2. git remote add origin <git repo link>
+3. git pull 
+after that you can see the all branch by
+4. git branch -a
+5.git checkout <branch name>
+6.run git status command
+7. git add .
+8.then run git commit command
+9.git push
+
 
