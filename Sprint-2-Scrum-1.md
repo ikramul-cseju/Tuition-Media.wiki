@@ -48,3 +48,11 @@ after that you can see the all branch by<br>
 9.git push<br>
 
 
+### Planning for Today:
+
+* 	We have to complete all the task before the deadline 
+* 	Have to create individual branch in current github repository according to features name.
+* 	If face any problem in github ,follow the steps 
+* 	Also update the Trello & slack properly
+
+
