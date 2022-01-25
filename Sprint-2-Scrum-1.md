@@ -34,7 +34,7 @@ There are five types of features will use in sprint 2.<br>
 
 ### Problem Occurs:
 
-Our team member **Ikramul Islam Emon**faced some issues when he tried to push folder in to our git repository. For this he find a solution. The steps he describes to us:<br>
+Our team member _**Ikramul Islam Emon**_ faced some issues when he tried to push folder in to our git repository. For this he find a solution. The steps he describes to us:<br>
 
 1. git init <br>
 2. git remote add origin <git repo link> <br>
