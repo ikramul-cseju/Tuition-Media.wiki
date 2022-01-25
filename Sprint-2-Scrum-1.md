@@ -34,17 +34,17 @@ There are five types of features will use in sprint 2.<br>
 
 ### Problem Occurs:
 
-Our team member Ikramul Islam Emon faced some issues when he tried to push folder in to our git repository. For this he find a solution. The steps he describes to us:<br****>
+Our team member **_Ikramul Islam Emon_ **faced some issues when he tried to push folder in to our git repository. For this he find a solution. The steps he describes to us:<br>
 
-1. git init
-2. git remote add origin <git repo link>
-3. git pull 
-after that you can see the all branch by
-4. git branch -a
-5.git checkout <branch name>
-6.run git status command
-7. git add .
-8.then run git commit command
-9.git push
+1. git init <br>
+2. git remote add origin <git repo link> <br>
+3. git pull  <br>
+after that you can see the all branch by<br>
+4. git branch -a <br>
+5.git checkout <branch name> <br>
+6.run git status command <br>
+7. git add . <br>
+8.then run git commit command <br>
+9.git push <br>
 
 
