@@ -22,3 +22,12 @@ There are five types of features will use in sprint 2.<br>
 4. Make Profile
 5. Searching 
 
+### Update About The Features:
+| __Features__           | __Appointed Team Members__ | __Deadlines__  | __Progress__   |
+|------------------------|----------------------------|----------------|----------------
+| Action-1               | EI                         | 02/03/2021     |30%             |
+| Action-2(1.1,1.2,1.3)  | EI                         | 02/03/2021     |
+| Action-2(1.4,1.5,2.1)  | SN                         | 02/03/2021     |
+| Action-2(2.2,2.3,2.4)  | SR                         | 02/03/2021     |
+|Action-5(2.5,3.1,3.2)   | AU,SH                      | 02/03/2021     |
+
