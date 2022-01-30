@@ -25,11 +25,11 @@ There are five types of features will use in sprint 2.<br>
 ### Update About The Features:
 | __Features__                     | __Appointed Team Members__ | __Deadlines__        | __Progress__   |
 |----------------------------------|----------------------------|----------------------|----------------
-| Payment Form                     | EI                         | 15 January, 2022     |      70%       |
-| Forgot password Authentication   | AU                         | 15 January, 2022     |      65%       |
-| Make Request for Teacher         | SR                         | 15 January, 2022     |      50%       |
-| Make Profile                     | SAN                        | 15 January, 2022     |      50%       |
-| Searching                        | SH                         | 15 January, 2022     |      20%       |
+| Payment Form                     | EI                         | 30 January, 2022     |      70%       |
+| Forgot password Authentication   | AU                         | 30 January, 2022     |      65%       |
+| Make Request for Teacher         | SR                         | 30 January, 2022     |      50%       |
+| Make Profile                     | SAN                        | 30 January, 2022     |      50%       |
+| Searching                        | SH                         | 30 January, 2022     |      00%       |
 
 
 ### Problem Occurs:
